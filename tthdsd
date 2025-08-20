@@ -1,0 +1,83 @@
+key: fir-firebase-7e66f
+b1: vào link tạo prj
+điền thông tin cần thiết => tạo
+
+vào </> web tạo tên prj
+=> lấy config
+
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyA2QKH_UYQ1RAdxUf00mixVDtUGJnDhJKs",
+  authDomain: "fir-firebase-7e66f.firebaseapp.com",
+  projectId: "fir-firebase-7e66f",
+  storageBucket: "fir-firebase-7e66f.firebasestorage.app",
+  messagingSenderId: "470362913173",
+  appId: "1:470362913173:web:56ffe4c26ce37ef3fc5e9c"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+
+chạy lệnh npm install -g firebase-tools
+
+b2: 
+firebase login
+firebase init
+firebase deploy
+
+
+b3 npm install firebase@7.24.0 @angular/fire@5.4.2 --legacy-peer-deps
+
+
+🔧 BƯỚC 4: IMPORT AngularFireModule VÀ AngularFireAuthModule
+import { AngularFireModule } from '@angular/fire';
+import { AngularFireAuthModule } from '@angular/fire/auth';
+import { environment } from '../environments/environment';
+
+@NgModule({
+  imports: [
+    AngularFireModule.initializeApp(environment.firebaseConfig),
+    AngularFireAuthModule,
+  ],
+})
+export class AppModule {}
+
+BƯỚC 5: CẤU HÌNH ĐĂNG NHẬP TRÊN FIREBASE
+Truy cập Authentication > Sign-in method:
+Bật Google:
+
+Click Google → Enable
+
+Nhập tên dự án (Project name)
+Bật Facebook:
+
+Cần có tài khoản Facebook Developer: https://developers.facebook.com/
+
+Tạo App → Products > Facebook Login
+
+Lấy App ID và App Secret
+
+Nhập vào Firebase
+
+Thêm URL callback vào Facebook:
+https://<project-id>.firebaseapp.com/__/auth/handler
+
+✅ Bật Apple:
+
+Cần tài khoản Apple Developer (99$/năm)
+
+Tạo “Sign in with Apple”
+
+Cung cấp thông tin dịch vụ (Service ID, redirect URI…)
+
+Nhập vào Firebase
+
+📌 Tài liệu chi tiết: https://firebase.google.com/docs/auth/web/apple
+
+id gg: project-470362913173
+
